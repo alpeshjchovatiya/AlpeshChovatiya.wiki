@@ -1,3 +1,5 @@
+**# Alpesh Chovatiya**
+
 📍 Vaughan, Canada, ON | 📧 alpeshjchovatiya@gmail.com
 
 I am a highly motivated Data Science professional with a strong drive to harness data insights and analytics to enhance organizational processes. I am committed to unlocking the value of data through modern analytical models, machine learning, deep learning, and data visualization. With expertise in SQL, Python, SAS, and Tableau, I aim to develop dynamic dashboards, create high-quality data sets, and accurately predict outcomes. I am eager to leverage my knowledge and experience to quickly become a valuable asset to the organization.
@@ -46,5 +48,5 @@ Number Of Products, Has CrCard, IsActiveMember, and Estimated Salary.
 [**IBM Data Science Capstone Project**](https://github.com/alpeshjchovatiya/IBM-Data-Science-Capstone-Project/tree/main):
 Developed a machine learning model to predict if the Falcon 9 first stage will land successfully or not.
 
-[**Data Visualization with Power BI and Tableau **](https://github.com/alpeshjchovatiya/PowerBI-Tableau---Auto-theft-from-GTA):
+[**Data Visualization with Power BI and Tableau**](https://github.com/alpeshjchovatiya/PowerBI-Tableau---Auto-theft-from-GTA):
 Developed a Power BI and Tableau to analyze Cars stolen from Greater Toronto Area between Years 2013 to 2023..
